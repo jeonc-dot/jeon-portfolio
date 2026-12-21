@@ -1,6 +1,6 @@
 "use client";
 import React, { useState } from 'react';
-import { ArrowUpRight, Mail, Database, Terminal, Cloud, Activity, Shield, Cpu, X, CheckCircle2, FileText, Globe, ExternalLink } from 'lucide-react';
+import { ArrowUpRight, Mail, Database, Terminal, Cloud, Activity, Shield, Cpu, X, CheckCircle2, FileText, Globe, ExternalLink, Building2, Layers } from 'lucide-react';
 
 const GithubIcon = () => (
   <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
@@ -61,18 +61,44 @@ export default function Portfolio() {
       impact: "Delivered an executive command suite that transforms raw multi-million-dollar transaction logs and telemetry streams into instant, high-contrast visual intelligence for executive decision-making."
     },
     {
-      title: "Sree Sankaracharya & ALAFCO Web Platforms",
+      title: "Sree Sankaracharya Educational Portal",
       category: "Client Project",
       role: "Full-Stack Engineer — IMIT Park",
-      desc: "Production Next.js web platforms with Express/MySQL APIs, Nodemailer workflows, and pixel-accurate responsive UIs for educational and industrial clients.",
-      tags: ["Next.js", "Node.js", "MySQL", "Nodemailer", "Tailwind CSS"],
+      desc: "Full-stack institutional portal with dynamic 76+ course filtering, 45+ branch discovery, exam hall tickets, certificate verification, and Nodemailer automation.",
+      tags: ["Next.js", "Express.js", "MySQL", "Nodemailer", "Tailwind CSS"],
       icon: <Globe className="w-6 h-6 text-sky-400" />,
       color: "from-sky-500/20 to-sky-500/5",
       image: "",
       liveUrl: "https://sreeshankaracharya.gitdr.com/",
-      problem: "Institutional and B2B industrial clients needed fast, SEO-ready web portals replacing legacy sites, with working enquiry pipelines, course/project directories, and strict mobile-to-desktop layout fidelity.",
-      architecture: "Built App Router Next.js frontends backed by Express/Sequelize REST APIs and Nodemailer SMTP/file-attachment handlers. Implemented dynamic routing, client-side filtering, automated email confirmations, and responsive breakpoints tested across 390px, 1024px, and 1440px viewports.",
-      impact: "Shipped production deployments powering course admissions, branch discovery, and B2B HVAC project showcases with end-to-end automated enquiry delivery."
+      problem: "A 31-year-old vocational education network with 45+ learning centres needed to replace an outdated static website with a unified full-stack admissions, student services, and course discovery platform.",
+      architecture: "Built a Next.js App Router frontend connected to an Express/Sequelize MySQL backend. Implemented dynamic course stream/duration filtering, automatic branch-to-centre enquiry routing via Nodemailer, admin hall-ticket & certificate verification workflows, and SEO redirects.",
+      impact: "Deployed to production (`sreeshankaracharya.gitdr.com`) powering 76+ active courses, automated enquiry delivery, and live student corner services."
+    },
+    {
+      title: "ALAFCO HVAC — Saudi Arabia",
+      category: "Client Project",
+      role: "Lead Frontend & Full-Stack Engineer — IMIT Park",
+      desc: "Enterprise B2B industrial HVAC website built 1:1 from Figma with 50+ static routes, Nodemailer contact & 5 MB CV upload APIs, and responsive 1024px/mobile layouts.",
+      tags: ["Next.js 16", "React 19", "Nodemailer", "Tailwind CSS", "Vercel"],
+      icon: <Building2 className="w-6 h-6 text-indigo-400" />,
+      color: "from-indigo-500/20 to-indigo-500/5",
+      image: "",
+      problem: "Saudi Arabia's leading HVAC ductwork manufacturer needed a pixel-accurate corporate web presence showcasing mega projects (Masjid Al-Haram, KAFD, KSU) with direct B2B enquiry and recruitment pipelines.",
+      architecture: "Engineered a 50-route Next.js 16 (Turbopack) application adhering 1:1 to Figma typography and spacing across mobile, 1024px, and 1440px breakpoints, paired with Nodemailer API routes for Contact enquiries and Careers applications supporting 5 MB CV attachments.",
+      impact: "Delivered a fast, static-optimized enterprise showcase with automated enquiry/CV email routing and zero horizontal overflow across all viewports."
+    },
+    {
+      title: "Kalingapuram & Enterprise Client Suite",
+      category: "Client Project",
+      role: "Full-Stack Engineer — IMIT Park",
+      desc: "Delivered production web & backend platforms across retail, healthcare, and services — including Ambili Jewellers (Kalingapuram), Hands4Heart, Age-Website, and IMIT platforms.",
+      tags: ["Next.js", "React", "Node.js", "REST APIs", "PM2 / Linux"],
+      icon: <Layers className="w-6 h-6 text-purple-400" />,
+      color: "from-purple-500/20 to-purple-500/5",
+      image: "",
+      problem: "Multiple regional businesses and startups needed rapid turnaround from stalled/backlog codebases to stable, mobile-responsive production deployments.",
+      architecture: "Executed end-to-end Figma-to-code frontends, REST API integrations, multilingual UTF-8 (Malayalam/English) typography support, WhatsApp/lead capture workflows, and PM2/Nginx production hosting.",
+      impact: "Cleared the entire agency delivery backlog across 6+ client projects, shipping stable, mobile-ready production builds on tight timelines."
     },
   ];
 
@@ -205,7 +231,7 @@ export default function Portfolio() {
         <section className="mb-16">
           <h2 className="text-2xl font-bold text-white mb-2 text-center tracking-tight">Client Work</h2>
           <p className="text-center text-zinc-500 mb-10 text-sm">Production systems built and deployed for paying enterprise clients.</p>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {clientProjects.map((proj, idx) => (
               <div 
                 key={idx} 
