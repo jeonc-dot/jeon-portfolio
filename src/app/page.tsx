@@ -1,10 +1,18 @@
 "use client";
 import React, { useState } from 'react';
-import { ArrowUpRight, Mail, Database, Terminal, Cloud, Activity, Shield, Cpu, X, CheckCircle2 } from 'lucide-react';
+import { ArrowUpRight, Mail, Database, Terminal, Cloud, Activity, Shield, Cpu, X, CheckCircle2, FileText, Globe, ExternalLink } from 'lucide-react';
 
 const GithubIcon = () => (
   <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
     <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.2c3-.3 6-1.5 6-6.5a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 5 3 6.2 6 6.5a4.8 4.8 0 0 0-1 3.2v4"></path>
+  </svg>
+);
+
+const LinkedinIcon = () => (
+  <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
+    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+    <rect width="4" height="12" x="2" y="9"></rect>
+    <circle cx="4" cy="4" r="2"></circle>
   </svg>
 );
 
@@ -51,6 +59,20 @@ export default function Portfolio() {
       problem: "C-suite executives and enterprise decision-makers often struggle with fragmented Excel datasets and disconnected operational metrics, making it difficult to track multi-currency revenue growth ($57.79M+ profit tracking), supply chain carbon compliance (3.71M+ tonnes CO2), and global demographic trends in real time.",
       architecture: "Engineered automated Big Data ingestion and statistical modeling pipelines using Microsoft Power BI and structured Excel modeling. Designed real-time telematics tracking for Supply Chain ESG Carbon compliance, multi-currency financial revenue growth models, and large-scale public health aggregation datasets with interactive filtering and predictive modeling.",
       impact: "Delivered an executive command suite that transforms raw multi-million-dollar transaction logs and telemetry streams into instant, high-contrast visual intelligence for executive decision-making."
+    },
+    {
+      title: "Sree Sankaracharya & ALAFCO Web Platforms",
+      category: "Client Project",
+      role: "Full-Stack Engineer — IMIT Park",
+      desc: "Production Next.js web platforms with Express/MySQL APIs, Nodemailer workflows, and pixel-accurate responsive UIs for educational and industrial clients.",
+      tags: ["Next.js", "Node.js", "MySQL", "Nodemailer", "Tailwind CSS"],
+      icon: <Globe className="w-6 h-6 text-sky-400" />,
+      color: "from-sky-500/20 to-sky-500/5",
+      image: "",
+      liveUrl: "https://sreeshankaracharya.gitdr.com/",
+      problem: "Institutional and B2B industrial clients needed fast, SEO-ready web portals replacing legacy sites, with working enquiry pipelines, course/project directories, and strict mobile-to-desktop layout fidelity.",
+      architecture: "Built App Router Next.js frontends backed by Express/Sequelize REST APIs and Nodemailer SMTP/file-attachment handlers. Implemented dynamic routing, client-side filtering, automated email confirmations, and responsive breakpoints tested across 390px, 1024px, and 1440px viewports.",
+      impact: "Shipped production deployments powering course admissions, branch discovery, and B2B HVAC project showcases with end-to-end automated enquiry delivery."
     },
   ];
 
@@ -132,12 +154,18 @@ export default function Portfolio() {
       <nav className="fixed w-full top-0 z-40 bg-[#09090b]/80 backdrop-blur-xl border-b border-white/5">
         <div className="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
           <div className="text-white font-bold tracking-tight text-xl">Jeon Prince.</div>
-          <div className="flex space-x-6 text-sm font-medium">
-            <a href="https://github.com/jeonc-dot" target="_blank" rel="noreferrer" className="flex items-center gap-2 hover:text-white transition-colors">
-              <GithubIcon /> GitHub
+          <div className="flex items-center space-x-5 text-sm font-medium">
+            <a href="https://github.com/jeonc-dot" target="_blank" rel="noreferrer" className="flex items-center gap-1.5 hover:text-white transition-colors">
+              <GithubIcon /> <span className="hidden sm:inline">GitHub</span>
             </a>
-            <a href="mailto:jeonc180@gmail.com" className="flex items-center gap-2 hover:text-white transition-colors">
-              <Mail className="w-4 h-4" /> Contact
+            <a href="https://www.linkedin.com/in/jeonprince/" target="_blank" rel="noreferrer" className="flex items-center gap-1.5 hover:text-white transition-colors">
+              <LinkedinIcon /> <span className="hidden sm:inline">LinkedIn</span>
+            </a>
+            <a href="/resume.pdf" target="_blank" rel="noreferrer" className="flex items-center gap-1.5 hover:text-white transition-colors">
+              <FileText className="w-4 h-4" /> <span className="hidden sm:inline">Resume</span>
+            </a>
+            <a href="mailto:jeonc180@gmail.com" className="flex items-center gap-1.5 hover:text-white transition-colors">
+              <Mail className="w-4 h-4" /> <span className="hidden sm:inline">Contact</span>
             </a>
           </div>
         </div>
@@ -154,60 +182,24 @@ export default function Portfolio() {
             I build software that solves <br className="hidden sm:block"/> real business problems.
           </h1>
           <p className="text-lg text-zinc-400 leading-relaxed mb-8">
-            Full-Stack Engineer based in Bengaluru, India. IBM Certified Big Data Engineer and Upwork Rising Talent. I specialize in building production B2B platforms — from legacy-to-cloud data bridges to multi-tenant ERP systems and IoT telemetry pipelines.
+            Full-Stack Engineer in India. IBM Certified Big Data Engineer and Upwork Rising Talent. I specialize in building production B2B platforms — from legacy-to-cloud data bridges to multi-tenant ERP systems and IoT telemetry pipelines.
           </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a href="mailto:jeonc180@gmail.com" className="px-6 py-3 bg-white text-black font-semibold rounded-full hover:scale-105 transition-transform shadow-lg shadow-white/10 flex items-center gap-2">
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <a href="mailto:jeonc180@gmail.com" className="px-6 py-3 bg-white text-black font-semibold rounded-full hover:scale-105 transition-transform shadow-lg shadow-white/10 flex items-center gap-2 text-sm">
               <Mail className="w-4 h-4" /> Email Me
             </a>
-            <div className="flex items-center gap-2 px-6 py-3 bg-zinc-900 border border-white/10 rounded-full text-sm font-medium text-zinc-300">
+            <a href="/resume.pdf" target="_blank" rel="noreferrer" className="px-6 py-3 bg-zinc-900 text-white font-semibold rounded-full border border-white/10 hover:border-white/25 transition-colors flex items-center gap-2 text-sm">
+              <FileText className="w-4 h-4" /> Resume (PDF)
+            </a>
+            <div className="flex items-center gap-2 px-5 py-3 bg-zinc-900 border border-white/10 rounded-full text-sm font-medium text-zinc-300">
               <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
               </span>
-              Available for Enterprise Contracts ($25/hr Baseline)
+              Open to Full-Stack Roles &amp; Enterprise Consulting
             </div>
           </div>
         </section>
-
-        {/* Project Card Component */}
-        {(() => {
-          const ProjectCard = ({ proj, idx }: { proj: any; idx: number }) => (
-            <div 
-              key={idx} 
-              onClick={() => setSelectedProject(proj)}
-              className="cursor-pointer group relative p-6 rounded-3xl bg-zinc-900/50 border border-white/5 hover:border-white/20 transition-all duration-300 hover:-translate-y-1 overflow-hidden shadow-lg flex flex-col justify-between"
-            >
-              <div className={`absolute inset-0 bg-gradient-to-br ${proj.color} opacity-0 group-hover:opacity-100 transition-opacity duration-500`}></div>
-              
-              <div className="relative z-10 flex flex-col h-full">
-                <div className="flex items-center justify-between mb-6">
-                  <div className="w-12 h-12 bg-zinc-950 rounded-2xl flex items-center justify-center shadow-md border border-white/5 group-hover:scale-110 transition-transform">
-                    {proj.icon}
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <span className={`text-xs font-semibold px-2.5 py-1 rounded-full border ${
-                      proj.category === 'Client Project' 
-                        ? 'bg-emerald-500/10 text-emerald-400 border-emerald-500/20' 
-                        : proj.category === 'Founder Project'
-                        ? 'bg-amber-500/10 text-amber-400 border-amber-500/20'
-                        : 'bg-zinc-500/10 text-zinc-400 border-white/5'
-                    }`}>
-                      {proj.category}
-                    </span>
-                  </div>
-                </div>
-                <h3 className="text-xl font-bold text-white mb-1">{proj.title}</h3>
-                <p className="text-xs text-zinc-500 mb-3 font-medium">{proj.tags[0]}</p>
-                <p className="text-sm text-zinc-400 mb-6 flex-grow line-clamp-3">{proj.desc}</p>
-                <div className="flex items-center text-xs font-semibold text-zinc-500 group-hover:text-white transition-colors">
-                  View Case Study <ArrowUpRight className="w-3 h-3 ml-1" />
-                </div>
-              </div>
-            </div>
-          );
-          return null;
-        })()}
 
         {/* Client Work */}
         <section className="mb-16">
@@ -218,7 +210,7 @@ export default function Portfolio() {
               <div 
                 key={idx} 
                 onClick={() => setSelectedProject(proj)}
-                className="cursor-pointer group relative p-6 rounded-3xl bg-zinc-900/50 border border-white/5 hover:border-white/20 transition-all duration-300 hover:-translate-y-1 overflow-hidden shadow-lg flex flex-col justify-between"
+                className="cursor-pointer group relative p-6 rounded-3xl bg-zinc-900/50 border border-white/5 hover:border-white/20 transition-all duration-300 hover:-translate-y-1 overflow-hidden shadow-lg flex flex-col"
               >
                 <div className={`absolute inset-0 bg-gradient-to-br ${proj.color} opacity-0 group-hover:opacity-100 transition-opacity duration-500`}></div>
                 <div className="relative z-10 flex flex-col h-full">
@@ -232,8 +224,8 @@ export default function Portfolio() {
                   </div>
                   <h3 className="text-xl font-bold text-white mb-1">{proj.title}</h3>
                   <p className="text-xs text-zinc-500 mb-3 font-medium">{proj.role}</p>
-                  <p className="text-sm text-zinc-400 mb-6 flex-grow line-clamp-3">{proj.desc}</p>
-                  <div className="flex items-center text-xs font-semibold text-zinc-500 group-hover:text-white transition-colors">
+                  <p className="text-sm text-zinc-400 mb-6 line-clamp-3">{proj.desc}</p>
+                  <div className="mt-auto pt-2 flex items-center text-xs font-semibold text-zinc-500 group-hover:text-white transition-colors">
                     View Case Study <ArrowUpRight className="w-3 h-3 ml-1" />
                   </div>
                 </div>
@@ -245,13 +237,13 @@ export default function Portfolio() {
         {/* Founder Project */}
         <section className="mb-16">
           <h2 className="text-2xl font-bold text-white mb-2 text-center tracking-tight">Founder Project</h2>
-          <p className="text-center text-zinc-500 mb-10 text-sm">My own startup — currently in active development.</p>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <p className="text-center text-zinc-500 mb-10 text-sm">My own startup — patent-pending Deep-Tech &amp; IoT MRV infrastructure.</p>
+          <div className="max-w-2xl mx-auto">
             {founderProjects.map((proj, idx) => (
               <div 
                 key={idx} 
                 onClick={() => setSelectedProject(proj)}
-                className="cursor-pointer group relative p-6 rounded-3xl bg-zinc-900/50 border border-white/5 hover:border-white/20 transition-all duration-300 hover:-translate-y-1 overflow-hidden shadow-lg flex flex-col justify-between"
+                className="cursor-pointer group relative p-6 rounded-3xl bg-zinc-900/50 border border-white/5 hover:border-white/20 transition-all duration-300 hover:-translate-y-1 overflow-hidden shadow-lg flex flex-col"
               >
                 <div className={`absolute inset-0 bg-gradient-to-br ${proj.color} opacity-0 group-hover:opacity-100 transition-opacity duration-500`}></div>
                 <div className="relative z-10 flex flex-col h-full">
@@ -265,8 +257,8 @@ export default function Portfolio() {
                   </div>
                   <h3 className="text-xl font-bold text-white mb-1">{proj.title}</h3>
                   <p className="text-xs text-zinc-500 mb-3 font-medium">{proj.role}</p>
-                  <p className="text-sm text-zinc-400 mb-6 flex-grow line-clamp-3">{proj.desc}</p>
-                  <div className="flex items-center text-xs font-semibold text-zinc-500 group-hover:text-white transition-colors">
+                  <p className="text-sm text-zinc-400 mb-6 line-clamp-3">{proj.desc}</p>
+                  <div className="mt-auto pt-2 flex items-center text-xs font-semibold text-zinc-500 group-hover:text-white transition-colors">
                     View Case Study <ArrowUpRight className="w-3 h-3 ml-1" />
                   </div>
                 </div>
@@ -279,12 +271,12 @@ export default function Portfolio() {
         <section className="mb-24">
           <h2 className="text-2xl font-bold text-white mb-2 text-center tracking-tight">Engineering Labs</h2>
           <p className="text-center text-zinc-500 mb-10 text-sm">Personal projects and technical explorations built to sharpen my engineering skills.</p>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {labProjects.map((proj, idx) => (
               <div 
                 key={idx} 
                 onClick={() => setSelectedProject(proj)}
-                className="cursor-pointer group relative p-6 rounded-3xl bg-zinc-900/50 border border-white/5 hover:border-white/20 transition-all duration-300 hover:-translate-y-1 overflow-hidden shadow-lg flex flex-col justify-between"
+                className="cursor-pointer group relative p-6 rounded-3xl bg-zinc-900/50 border border-white/5 hover:border-white/20 transition-all duration-300 hover:-translate-y-1 overflow-hidden shadow-lg flex flex-col"
               >
                 <div className={`absolute inset-0 bg-gradient-to-br ${proj.color} opacity-0 group-hover:opacity-100 transition-opacity duration-500`}></div>
                 <div className="relative z-10 flex flex-col h-full">
@@ -298,8 +290,8 @@ export default function Portfolio() {
                   </div>
                   <h3 className="text-xl font-bold text-white mb-1">{proj.title}</h3>
                   <p className="text-xs text-zinc-500 mb-3 font-medium">{proj.tags[0]}</p>
-                  <p className="text-sm text-zinc-400 mb-6 flex-grow line-clamp-3">{proj.desc}</p>
-                  <div className="flex items-center text-xs font-semibold text-zinc-500 group-hover:text-white transition-colors">
+                  <p className="text-sm text-zinc-400 mb-6 line-clamp-3">{proj.desc}</p>
+                  <div className="mt-auto pt-2 flex items-center text-xs font-semibold text-zinc-500 group-hover:text-white transition-colors">
                     View Case Study <ArrowUpRight className="w-3 h-3 ml-1" />
                   </div>
                 </div>
@@ -345,16 +337,22 @@ export default function Portfolio() {
 
       {/* Footer / Consultation CTA */}
       <footer className="py-16 text-center text-sm border-t border-white/5 text-zinc-600 flex flex-col items-center justify-center gap-4 bg-black/40">
-        <div className="text-white font-bold text-lg">Initiate a Technical Consultation</div>
-        <p className="text-zinc-400 max-w-md mx-auto text-xs">
-          Available for select B2B SaaS consulting, cloud architecture builds, and long-term full-stack engineering contracts. Starting baseline at $25.00/hr.
+        <div className="text-white font-bold text-lg">Initiate a Technical Conversation</div>
+        <p className="text-zinc-400 max-w-md mx-auto text-xs px-4">
+          Open to full-stack engineering roles, B2B SaaS consulting, and cloud architecture builds.
         </p>
-        <div className="flex gap-4 mt-2">
-          <a href="mailto:jeonc180@gmail.com" className="px-5 py-2.5 bg-white text-black font-semibold rounded-full hover:scale-105 transition-transform text-xs">
-            Email Me Directly
+        <div className="flex flex-wrap justify-center gap-3 mt-2 px-4">
+          <a href="mailto:jeonc180@gmail.com" className="px-5 py-2.5 bg-white text-black font-semibold rounded-full hover:scale-105 transition-transform text-xs flex items-center gap-1.5">
+            <Mail className="w-3.5 h-3.5" /> Email Me Directly
           </a>
-          <a href="https://github.com/jeonc-dot" target="_blank" rel="noreferrer" className="px-5 py-2.5 bg-zinc-900 text-white font-semibold rounded-full border border-white/10 hover:bg-zinc-800 transition-colors text-xs">
-            View GitHub Repo
+          <a href="https://www.linkedin.com/in/jeonprince/" target="_blank" rel="noreferrer" className="px-5 py-2.5 bg-zinc-900 text-white font-semibold rounded-full border border-white/10 hover:bg-zinc-800 transition-colors text-xs flex items-center gap-1.5">
+            <LinkedinIcon /> LinkedIn
+          </a>
+          <a href="https://github.com/jeonc-dot" target="_blank" rel="noreferrer" className="px-5 py-2.5 bg-zinc-900 text-white font-semibold rounded-full border border-white/10 hover:bg-zinc-800 transition-colors text-xs flex items-center gap-1.5">
+            <GithubIcon /> GitHub
+          </a>
+          <a href="/resume.pdf" target="_blank" rel="noreferrer" className="px-5 py-2.5 bg-zinc-900 text-white font-semibold rounded-full border border-white/10 hover:bg-zinc-800 transition-colors text-xs flex items-center gap-1.5">
+            <FileText className="w-3.5 h-3.5" /> Resume (PDF)
           </a>
         </div>
         <p className="mt-8 text-zinc-600 text-xs">© {new Date().getFullYear()} Jeon Prince. Engineered in India.</p>
@@ -427,6 +425,19 @@ export default function Portfolio() {
                 </span>
               ))}
             </div>
+
+            {selectedProject.liveUrl && (
+              <div className="mt-6 pt-5 border-t border-white/10 flex flex-wrap gap-3">
+                <a
+                  href={selectedProject.liveUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2 bg-white text-black text-xs font-semibold rounded-full hover:scale-105 transition-transform"
+                >
+                  <ExternalLink className="w-3.5 h-3.5" /> Visit Live Project
+                </a>
+              </div>
+            )}
           </div>
         </div>
       )}
